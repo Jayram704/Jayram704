@@ -57,6 +57,11 @@ Specializing in **Reinforcement Learning** & **Cloud Architecture**.
 
 ---
 
+### 🌱 Open Source Contributions
+**[scikit-learn](https://github.com/scikit-learn/scikit-learn)** is a good match for my Python and machine-learning interests. Explore [open issues](https://github.com/scikit-learn/scikit-learn/issues) and read the [contribution guide](https://scikit-learn.org/dev/developers/contributing.html) to get started.
+
+---
+
 ### 🏆 Oracle Certifications
 <p align="left">
   <img src="https://img.shields.io/badge/OCI_Generative_AI-Professional-red?style=flat-square&logo=oracle" />
